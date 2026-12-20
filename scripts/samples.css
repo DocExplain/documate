@@ -1,0 +1,68 @@
+/* SPDX-License-Identifier: LicenseRef-SA-NC-1.0 */
+#sample-reader{padding:16px;margin-bottom:16px;border:1px solid #abc2ee;background:#eff6ff;border-radius:12px;color:#142e5f}
+    #sample-reader h3,#sample-reader p{margin:0 0 10px;line-height:1.48}
+    #sample-reader .row{display:flex;flex-wrap:wrap;gap:10px}
+    #sample-reader .btn,#btnExplainAll,#btnSave,#btnLoad,#result+.btn{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+    #sample-reader button[aria-pressed=true]{background:#153e86;color:#fff;box-shadow:inset 0 0 0 2px #0c2b61}
+    #sample-reader button[aria-pressed=true]::before{content:"✓ "}
+    #btnExplainSel[hidden],#result+.btn[hidden]{display:none!important}
+    #result h4,#result p{margin:.55em 0;line-height:1.6}
+    #result+.btn{margin-top:10px}
+    #sample-reader :focus-visible,#result:focus-visible{outline:3px solid #2572cf;outline-offset:3px}
+    @media(max-width:580px){#sample-reader .btn{width:100%;flex:auto}#docText{box-sizing:border-box;max-width:100%}}
+*,*::before,*::after{box-sizing:border-box}
+header{padding:14px 16px}
+header .wrap,header .brand{flex-wrap:wrap;min-width:0}
+header .lang{margin-inline-start:auto}
+header .brand-logo{border-radius:12px;flex:none}
+header .header-contact{margin:0}
+main{grid-template-columns:minmax(0,1.28fr) minmax(0,.82fr);align-items:start}
+main>*,main .row>*{min-width:0;overflow-wrap:anywhere}
+#work-card{grid-row:span 3}
+#hero-title{letter-spacing:-.025em;line-height:1.2;margin:.2em 0 .5em}
+#hero-sub{line-height:1.5}
+.store-badges{justify-content:flex-start;gap:10px;margin:16px 0 24px}
+.store-badges a{color:#fff;text-decoration:none;font-weight:650;background:#142b4e;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;padding:8px 14px;gap:12px}
+.store-badges a::after{content:"";width:8px;height:8px;border-top:2px solid;border-right:2px solid}
+.store-badges a:hover,.store-badges a:focus-visible{background:#1752bd}
+#sample-reader{background:#f1f6ff;border-color:#bbd1fa}
+#sample-reader h3{color:#193e79}
+#sample-reader .btn{background:#fff;color:#14396f;flex:1 1 150px;border:1px solid #a7c7ef;text-align:start;display:flex;align-items:center;gap:10px}
+#sample-reader button::before{content:"";display:inline-block;flex:none;width:28px;height:28px;background:currentColor;mask:var(--doc-symbol) center/contain no-repeat;-webkit-mask:var(--doc-symbol) center/contain no-repeat}
+#sample-reader [data-sample=parking]{--doc-symbol:url("data:image/svg+xml,%3Csvg viewBox='0 0 28 28' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='3' y='3' width='22' height='22' rx='5'/%3E%3Cpath d='M11 20V8h4a4 4 0 0 1 0 8h-4'/%3E%3C/svg%3E")}
+#sample-reader [data-sample=visa]{--doc-symbol:url("data:image/svg+xml,%3Csvg viewBox='0 0 28 28' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='5' y='2' width='18' height='24' rx='3'/%3E%3Ccircle cx='14' cy='12' r='5.2'/%3E%3Cellipse cx='14' cy='12' rx='1.8' ry='5.2'/%3E%3Cpath d='M9 12h10M10 21h8'/%3E%3C/svg%3E")}
+#sample-reader button[aria-pressed=true]::before{content:""}
+#sample-reader .btn[aria-pressed=true]{background:#194996;color:white}
+#sample-reader .btn:hover{border-color:#205ab4}
+#work-card .file-row,#work-card :is(#label-region,#region,#label-ask,#question),#work-card .row:has(#btnAskAll),#work-card .badges,#ocr-status[hidden],#result:empty{display:none}
+#docText{line-height:1.5;min-height:160px;padding:14px;width:100%;scroll-margin-block:120px}
+#work-card .btn:focus-visible{outline:3px solid #3377cc;outline-offset:3px}
+#work-card .row{flex-wrap:wrap}
+#result{white-space:normal;line-height:1.5;font-size:1rem}
+#result h4{color:#194478}
+#consentBox{max-height:45dvh;overflow:auto}
+#consentBox button, select{min-height:44px}
+@media(max-width:980px){
+  main{grid-template-columns:minmax(0,1fr);max-width:720px;margin:16px auto}
+  main>*{grid-column:1/-1!important;grid-row:auto!important}
+  #work-card{grid-row:auto}
+  header .wrap{gap:10px}
+}
+@media(max-width:640px){
+  header{position:static;padding:12px}
+  header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+  header .brand{gap:8px;flex-wrap:nowrap}
+  header .brand p{display:none}
+  header .brand-logo{width:34px;height:34px}
+  header .header-contact{padding:8px 10px;min-height:44px}
+  header .lang{justify-content:space-between;margin:0;grid-column:1/-1}
+  header .lang select{font-size:16px;max-width:65%}
+  main{padding:0 10px}
+  .card{padding:16px}
+  #hero-title{font-size:clamp(1.3rem,5.6vw,1.6rem)}
+  .store-badges{gap:6px}
+  .store-badges a{font-size:14px;padding:8px 10px;gap:8px}
+  #sample-reader{padding:12px}
+  #work-card #btnExplainAll{width:100%}
+  #work-card .row>.btn{flex-grow:1}
+}
