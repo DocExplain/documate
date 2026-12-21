@@ -31,7 +31,7 @@ C'est la partie la plus "technique". Suis bien les étapes.
    - Dans Trousseaux d'accès, trouve ce certificat (ex: "Apple Distribution: Ton Nom").
    - Fais un clic-droit dessus > **Exporter**.
    - Choisis le format `.p12`.
-   - **Important :** Mets un mot de passe fort (ex: `DocuMate2024!`) et retiens-le bien !
+   - Utilise un mot de passe unique généré par un gestionnaire de mots de passe. Stocke-le dans le coffre de l’équipe et dans la variable secrète appropriée de Codemagic.
 
 👉 Tu as maintenant un fichier `ios_distribution.p12`.
 
